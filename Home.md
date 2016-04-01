@@ -1,0 +1,28 @@
+# Welcome to the ECE-Inventory wiki!
+
+# Deployment
+Here are some tips for deploying the .NET application to IIS on a Windows Server. Hopefully this could help saving some time and effort for developers working on this project in the future.
+
+### LinqToExcel
+We use [LinqToExcel](https://github.com/paulyoder/LinqToExcel) to read the xlsx file. You may encounter problem suggested in this [thread](http://www.mikesdotnetting.com/article/280/solved-the-microsoft-ace-oledb-12-0-provider-is-not-registered-on-the-local-machine) suggested, This two Microsoft Access Database Engines need to be installed.
+
+https://www.microsoft.com/en-us/download/details.aspx?id=13255 (64 bit version on Windows Server)
+
+https://www.microsoft.com/en-us/download/details.aspx?id=23734
+
+### Firewall
+Don't forget to check the security rules of your firewall when configuring the VM. The security rules for database server also need to be configured.
+
+### IIS
+Generally when configuring a new VM, you need to install a bunch of windows features. Look at these links for your reference.
+
+http://www.asp.net/mvc/overview/deployment/visual-studio-web-deployment/deploying-to-iis
+http://www.iis.net/learn/publish/troubleshooting-web-deploy/troubleshooting-web-deploy-problems-with-visual-studio
+
+When deploy from VS to remote server, be sure to enter the correct ip address & port number, make sure that port is open on the remote server.
+
+If you get a 404 error when VS trying to connect to remote server, you may want to check this out.
+
+http://stackoverflow.com/questions/13870561/getting-a-404-from-wmsvc-via-msdeploy-exe
+
+_Google & Stack overflow is your friend!_
