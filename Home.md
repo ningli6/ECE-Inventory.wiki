@@ -30,4 +30,4 @@ Create a folder App_Data in PATH_TO_IIS_ROOT such as C:\inetpub\wwwroot (root pa
 
 Right click on the App_Data, go to Properties -> Security where you can grand different control permissions for different groups and users.
 
-_Google & Stack overflow is your friend!_
+_Google & Stack overflow are your friends!_
