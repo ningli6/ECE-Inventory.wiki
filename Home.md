@@ -10,6 +10,12 @@ https://www.microsoft.com/en-us/download/details.aspx?id=13255 (64 bit version o
 
 https://www.microsoft.com/en-us/download/details.aspx?id=23734
 
+Also, be sure to enable IIS to run 32 bits app. 
+
+http://stackoverflow.com/questions/25228259/could-not-load-file-or-assembly-linqtoexcel-version
+
+http://www.mikesdotnetting.com/article/280/solved-the-microsoft-ace-oledb-12-0-provider-is-not-registered-on-the-local-machine
+
 ### Firewall
 Don't forget to check the security rules of your firewall when configuring the VM. The security rules for database server also need to be configured.
 
@@ -17,11 +23,16 @@ Don't forget to check the security rules of your firewall when configuring the V
 Generally when configuring a new VM, you need to install a bunch of windows features. Look at these links for your reference.
 
 http://www.asp.net/mvc/overview/deployment/visual-studio-web-deployment/deploying-to-iis
+
 http://www.iis.net/learn/publish/troubleshooting-web-deploy/troubleshooting-web-deploy-problems-with-visual-studio
 
 When deploy from VS to remote server, be sure to enter the correct ip address & port number, make sure that port is open on the remote server.
 
-If you get a 404 error when VS trying to connect to remote server, you may want to check this out.
+Don't forget to install Web Management Service from Web deploy.
+
+http://stackoverflow.com/questions/6406590/web-deploy-in-visual-studio-2010-web-management-service-is-missing
+
+If you get a 404 error when VS trying to connect to remote server, be sure to enable IIS Deployment Handler.
 
 http://stackoverflow.com/questions/13870561/getting-a-404-from-wmsvc-via-msdeploy-exe
 
