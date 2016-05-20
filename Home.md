@@ -19,6 +19,8 @@ http://www.mikesdotnetting.com/article/280/solved-the-microsoft-ace-oledb-12-0-p
 ### Firewall
 Don't forget to check the security rules of your firewall when configuring the VM. The security rules for database server also need to be configured.
 
+Configure the security rule for database server as well.
+
 ### IIS
 Generally when configuring a new VM, you need to install a bunch of windows features. Look at these links for your reference.
 
@@ -28,7 +30,7 @@ http://www.iis.net/learn/publish/troubleshooting-web-deploy/troubleshooting-web-
 
 When deploy from VS to remote server, be sure to enter the correct ip address & port number, make sure that port is open on the remote server.
 
-Don't forget to install Web Management Service from Web deploy.
+Don't forget to install Web Management Service from Web deploy. Be sure to check _Enable remote connections_.
 
 http://stackoverflow.com/questions/6406590/web-deploy-in-visual-studio-2010-web-management-service-is-missing
 
