@@ -44,3 +44,6 @@ Create a folder App_Data in PATH_TO_IIS_ROOT such as C:\inetpub\wwwroot (root pa
 Right click on the App_Data, go to Properties -> Security where you can grand different control permissions for different groups and users.
 
 _Google & Stack overflow are your friends!_
+
+# Seed the database
+To seed the database for the first time, you can just upload the entire ECE inventory excel spreadsheet from the web management portal. Make sure that the table name is _Item_, which is what the backend code expects.
